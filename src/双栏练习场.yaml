@@ -44,12 +44,8 @@ $schema: Dialog
         - 根据案例实现的步骤顺序，我会按照顺序进行步骤讲解，你也可以按照这个顺序完成任务。
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
-      文件名: 系统文件
-      链接: https://res.pandateacher.com/DJOAUP7R1668690815786.zip
-  - 云桌面上传:
-      云桌面id: dt-lMXiTwLf 
-      文件名: 代码运行文件
-      链接: https://res.pandateacher.com/4AR8T1IE1667903816399.zip
+      文件名: 代码包
+      链接: https://res.pandateacher.com/FJ1BM3691669114521532.zip
   - 发言:
        谁: 吴枫
        说:
