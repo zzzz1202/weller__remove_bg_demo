@@ -11,23 +11,24 @@ $schema: Dialog
       等级: 1
     - 标题: 基本教程
       等级: 1
-    - 标题: 1. 安装编程环境与系统文件
+    - 标题: 1. 安装编程环境
       等级: 2
     - 标题: 1.1 Python环境
       等级: 3
     - 标题: 1.2 Vscode编辑器
       等级: 3
-    - 标题: 1.3 Node系统文件
-      等级: 3
     - 标题: 2. 下载代码文件并解压
       等级: 2
     - 标题: 3. 在vscode终端输入模块安装指令
       等级: 2
-    - 标题: 4. 在tasks文件填写要爬取的视频链接
+    - 标题: 4. 在removbg官网注册账号，获取抠图的API密钥
       等级: 2
-    - 标题: 5. 在vscode终端输入项目执行指令
+    - 标题: 5. 在vscode终端，点击main.py文件，对文件进行修改
       等级: 2
- 
+    - 标题: 6. 将需要抠图的图片放在代码包里面的img文件夹
+      等级: 2
+    - 标题: 7. 在vscode终端输入项目执行指令
+      等级: 2
   内容:
   - 大纲:
       标题: 案例背景
@@ -59,23 +60,21 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 接下来我们一起了解一下本案例的基本教程吧。
+        - 我们知道这个案例可以用来做什么之后，接下来就开始进入基本教程的步骤浏览。
   - 大纲:
       标题: 基本教程
       等级: 1
   - 发言:
        谁: 吴枫
        说:
-        - 关于教程，相信大家都有过这样的经历，尝试在网页上搜索怎么用python爬取视频的教程
-        - 但你会发现这些教程操作对于小白和python萌新们，特别不友好，比如👇
+        - 关于这个教程，我想每个人都曾经尝试着在网上搜索如何批量进行抠图，从抠图的重复性工作解放出来。
+        - 但是，你会发现，这些教程，对小白和 python的新手来说，让人难以实现成功的效果。
+        
   - 图片:
         地址: https://res.pandateacher.com/N22DDEOT1668246629716.jpg
   - 发言:
        谁: 吴枫
        说:
-        - 看着这些教程，感觉学习了个寂寞，无法将代码真正跑起来，看得**云里雾里，不知其所以然**。
-        - 因为大部分的教程文档，是给专业的程序员看，导致我们学习python应用有了第一道的门槛——**教程看不懂**。
-        - 不过在这里，吴枫老师还是想要告诉大家，想要快速入门python实操，其实最快的途径还是看教程文档。
         - 但是吴枫老师今天写的基本教程文档会和网络上文档不一样，我会给大家提供跑这个代码的思路框架。
         - 首先我会带着大家过一遍基本教程，在这个过程中，大家暂时不需要在自己的电脑上进行操作，只需要大概浏览一遍。
         - 然后我们会通过云桌面进行实操，来实现案例代码的效果。
@@ -87,12 +86,12 @@ $schema: Dialog
        说:
         - 接下来，我们一起来看一下跑本案例代码的第一步是什么？
   - 大纲:
-      标题: 1. 安装编程环境与系统文件
+      标题: 1. 安装编程环境
       等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 没错，第一步我们需要安装python环境、vscode编辑器软件、node.js 系统文件，当然这些安装我已经在云桌面上给大家安装好了，如果大家想要了解和下载，我可以给大家简单介绍一下。
+        - 没错，第一步我们需要安装python环境、vscode编辑器软件，当然这些安装我已经在云桌面上给大家安装好了，如果大家想要了解和下载，我可以给大家简单介绍一下。
   - 大纲:
       标题: 1.1 Python环境
       等级: 3
@@ -111,29 +110,22 @@ $schema: Dialog
         - VSCode是一个编辑器软件 可以帮助我们 运行 扩展名为.py的文件，就像我们如果要打开 文件名后缀 是.doc 以及 .xlsx 的文件，都需要先下载wps软件才能够打开这些文件。
         - 同样的理解 VSCode 这个软件，可以打开 python代码文件，想要进一步了解可以点击蓝色字体阅读👉[Vscode文档](https://code.visualstudio.com/docs)进行了解。
         - 安装的时候，可以根据自己电脑的操作系统下载相应的安装包，windows系统点击下载👉 [Windows-Vscode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)，mac系统点击下载👉[Mac-Vscode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)。
-  - 大纲:
-      标题: 1.3 Node系统文件
-      等级: 3
-  - 发言:
-       谁: 吴枫
-       说:
-        - Node是跑本案例代码所依赖的系统环境，没有安装这个系统文件，这个代码是跑不起来的，想要了解Node可点击蓝色字体了解👉[Node文档](https://nodejs.org/en/docs/)。
-        - Node系统文件也是分windows和mac操作系统，大家根据自己电脑的操作系统下载相应的安装包，windows系统，点击下载👉[Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) ，mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
-        - 接下来第二步就是下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
+
   - 大纲:
       标题: 2. 下载代码文件并解压
       等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 在云桌面实操中，我也会给到文件，大家可以将文件进行下载，点击[抖音视频爬取代码包](https://res.pandateacher.com/4AR8T1IE1667903816399.zip)
+        - 有了这两个必备环境和软件之后，就可以下载我们的代码包，点击蓝色字体进行下载[AI抠图代码包](https://res.pandateacher.com/Z6HH7T4S1669174990644.zip)
+        - 当然，在云桌面实操中，我也会给到文件，大家可以将文件进行下载。
         - 解压代码包之后，我们需要在vscode编辑器上打开这个文件，并新建终端，开始运行代码，如下
   - 图片:
-        地址: https://res.pandateacher.com/CENWS72D1668246768818.png
+        地址: https://res.pandateacher.com/16HKBOHV1669181109038.png
   - 发言:
        谁: 吴枫
        说:
-        - 在使用vscode编辑器过程中，如有遇到困难，可以在吴枫订阅平台免费订阅吴枫vscode基本操作指南。
+        - 在使用vscode编辑器过程中，如有遇到困难，可以在吴枫订阅平台订阅吴枫vscode基本操作指南。
         - 接下来到了跑代码的重头戏，就是安装这个案例代码所依赖的模块和库。
   - 大纲:
       标题: 3. 在vscode终端输入模块安装指令
@@ -142,65 +134,72 @@ $schema: Dialog
        谁: 吴枫
        说: 
         - 跑代码是一门手艺活，需要在终端输入以下代码       
-        - pip install -r requirements.txt
+        - pip install removebg
   - 发言:
        谁: 吴枫
        说: 
         - 输出的结果显示如下
   - 图片:
-        地址: https://res.pandateacher.com/WCCQY3WL1668246808261.png
+        地址: https://res.pandateacher.com/1XU8VCBM1669177022873.png
   - 发言:
        谁: 吴枫
        说:
-        - 我们会发现，上面显示了很多我们不知道的**模块**和**库**，吴枫老师来告诉你，其实这些模块和库正是能够让这个案例代码跑起来的重要组成部分。
-        - 需要想要了解这些模块和库的使用，可以点击相对应的模块和库的链接进行查看。
+        - 我们会发现，上面显示了正在下载removebg的库和模块，吴枫老师来告诉你，其实这些模块和库正是能够让这个案例代码跑起来的重要组成部分。
+        - 如果需要想要了解这些模块和库的使用，可以点击相对应的模块和库的链接进行查看。
   - 发言:
        谁: 吴枫
        说:
         - |
           本项目依赖的模块，可以点击下方超链接进行查看
-          *  [autopep8](https://pypi.org/project/autopep8/#installation)
-          *  [certifi](https://pypi.org/project/certifi/)
-          *  [charset-normalizer](https://pypi.org/project/charset-normalizer/)
-          *  [commonmark](https://pypi.org/project/commonmark/)
-          *  [dill](https://pypi.org/project/dill/)
-          *  [idna](https://pypi.org/project/idna/)
-          *  [multiprocess](https://pypi.org/project/multiprocess/)
-          *  [ply](https://pypi.org/project/ply/)
-          *  [pycodestyle](https://pypi.org/project/pycodestyle/)
-          *  [requests](https://pypi.org/project/requests/)
-          *  [rich](https://pypi.org/project/rich/)
-          *  [six](https://pypi.org/project/six/)
-          *  [toml](https://pypi.org/project/toml/)
-          *  [urllib3](https://pypi.org/project/urllib3/)
-          * 接下来我们可以在task.txt 文件开始设置一些信息。
+          *  [removebg](https://pypi.org/project/remove-bg-api/)
+
+        
   - 大纲:
-      标题: 4. 在tasks文件填写要爬取的视频链接
+      标题: 4. 在removbg官网注册账号，获取抠图的API密钥
       等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/IMTBH1KY1668246845946.png
+
   - 发言:
        谁: 吴枫
        说:
-        - tasks.txt文件是在这个案例代码项目里的角色。
-        - 它可以实现我们爬取视频的一些个性化需求的设置。
-        - 我们设置好链接之后，可以开始跑代码。
+        - |
+        - 根据官网的指引进行注册，点击右边蓝色字体👉[removebg官网](https://www.remove.bg/zh/api#remove-background)
+        - 注册完之后，根据官网指引获取API密钥，点击右边蓝色字体👉[获取API密钥](remove.bg /zh/api#api-changelog)
+        - 复制API密钥后，接下来我们要开始在main.py文件里开始修改代码。
   - 大纲:
-      标题: 5. 在vscode终端输入项目执行指令
+      标题: 5. 在vscode终端，点击main.py文件，对文件进行修改
+
       等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 一起来见证奇迹的时刻，快看python正在爬取这个抖音用户的视频，如图
+        - 回到vscode终端，点击main.py文件，根据下面👇的图进行修改，并【ctrl+s】进行保存。
   - 图片:
-        地址: https://res.pandateacher.com/WCCQY3WL1668246808261.png
+        地址: https://res.pandateacher.com/8NXLPKCZ1669179401481.png #需要替换图片
+  - 大纲:
+      标题: 6. 将需要抠图的图片放在代码包里面的img文件夹
+      等级: 2 
   - 发言:
        谁: 吴枫
        说:
-        - 代码运行结束，我们一起来看看视频成功下载下来的效果。
+        - 将需要抠图的图片放在代码包里面的img文件夹，并【ctrl+s】进行保存。   
   - 图片:
-        地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
+        地址: https://res.pandateacher.com/BZKAQJW31669180552666.png
+
+  - 大纲:
+      标题: 7. 在vscode终端输入项目执行指令
+      等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 这个案例代码成功在**5分钟内**就完成了我们 日常重复一个一个将视频保存下来并下载到电脑的过程。
+        - python main.py
+
+  - 发言:
+       谁: 吴枫
+       说:
+        - 代码运行结束，我们一起来看一下图片抠图后的效果。
+  - 图片:
+        地址: https://res.pandateacher.com/MNEXPZMB1669180825503.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 这个案例代码成功在**5分钟内**就完成了我们日常重复一个一个抠图的动作的过程。
