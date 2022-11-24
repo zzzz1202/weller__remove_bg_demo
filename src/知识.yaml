@@ -134,7 +134,10 @@ $schema: Dialog
        谁: 吴枫
        说: 
         - 跑代码是一门手艺活，需要在终端输入以下代码       
-        - pip install removebg
+        - |
+         ```python
+          pip install removebg
+          ```
   - 发言:
        谁: 吴枫
        说: 
@@ -161,7 +164,6 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - |
         - 根据官网的指引进行注册，点击右边蓝色字体👉[removebg官网](https://www.remove.bg/zh/api#remove-background)
         - 注册完之后，根据官网指引获取API密钥，点击右边蓝色字体👉[获取API密钥](remove.bg /zh/api#api-changelog)
         - 复制API密钥后，接下来我们要开始在main.py文件里开始修改代码。
@@ -191,7 +193,10 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - python main.py
+        - |
+         ```python
+         python main.py
+         ```
 
   - 发言:
        谁: 吴枫
