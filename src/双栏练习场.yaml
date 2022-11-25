@@ -74,7 +74,8 @@ $schema: Dialog
         - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
         - 在这之前，当你看到要上传的代码文件夹后，点击上传文件夹，它会自动帮助你解压。
         - 你一定要等待它解压完成后，再使用VS Code打开文件夹。
-        - 【这里加个图解释一下，防止报错】
+  - 图片:
+      地址: https://res.pandateacher.com/QHJSN8YI1669363315028.png
   - 大纲:
       标题: 1.准备运行环境
       等级: 1
@@ -166,7 +167,7 @@ $schema: Dialog
       说:
         - 运行成功后的结果如下图。
   - 图片:
-      地址: https://res.pandateacher.com/NRLX9EGQ1669344776694.png
+      地址: https://res.pandateacher.com/ZO4R34ZJ1669344776631.png
   - 发言:
       谁: 吴枫
       说:
@@ -192,10 +193,15 @@ $schema: Dialog
       标题: 3.获取抠图网站API密钥
       等级: 1
   - 大纲:
-      标题: a.打开txt文件，复制里面的网页链接，粘贴到谷歌浏览器
+      标题: a.打开抠图网页
       等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+        - 将抠图网页链接粘贴到谷歌浏览器
+        - 网页链接：https://www.remove.bg/zh/api#remove-background
   - 图片:
-      地址: https://res.pandateacher.com/CQM6QLL31669345285061.png
+      地址: https://res.pandateacher.com/435WICV11669363388708.jpg
   - 大纲:
       标题: b.点击【Get API Key】，使用电子邮箱注册账号
       等级: 2
