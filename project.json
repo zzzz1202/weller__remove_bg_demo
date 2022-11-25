@@ -1,5 +1,5 @@
 {
-  "name": "一键批量抠图案例分享",
+  "name": "临时发布",
   "description": "利用 Python 脚本调用 removebg api 实现一键批量抠图",
   "version": "0.0.1",
   "main": "main",
