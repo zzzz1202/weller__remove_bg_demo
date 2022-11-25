@@ -1,34 +1,50 @@
 $schema: Dialog
 
 对话:
-  标题: 一键批量抠图案例分享
+  标题: AI一键抠图案例分享
 
   大纲列表:
-    - 标题: 1.打开文件夹
+    - 标题: 1.准备运行环境
       等级: 1
-    - 标题: a.在桌面找到【代码运行文件】，单击右键，选择【通过Code打开】
+    - 标题: a.打开VS Code，点击扩展按钮
       等级: 2
-    - 标题: b.选择信任此作者
+    - 标题: b.在搜索框输入Chinese，点击install，并在右边再次点击install
       等级: 2
-    - 标题: 2.爬取抖音视频
+    - 标题: c.重启VS Code
+      等级: 2
+
+    - 标题: 2.打开代码包
       等级: 1
-    - 标题: a.点击文件夹最下方的【task.txt】
+    - 标题: a.拖动文件夹至代码区
       等级: 2
-    - 标题: b.将下面的链接粘贴在下图所示的代码框内
+    - 标题: b.“信任此作者”
       等级: 2
     - 标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
       等级: 2
-    - 标题: d.在终端窗口输入一条指令：python main.py
+    - 标题: d.在终端窗口输入一条指令：pip install removebg，并回车
       等级: 2
-    - 标题: e.输入完指令之后，点击【enter】回车键，使代码开始运行。
-      等级: 2
-    - 标题: 3.查看本地下载的视频文件
+
+    - 标题: 3.获取抠图网站API密钥
       等级: 1
-    - 标题: a.在vscode内部查看
+    - 标题: a.打开txt文件，复制里面的网页链接，粘贴到谷歌浏览器
       等级: 2
-    - 标题: b.在电脑文件夹里查看
+    - 标题: b.点击【Get API Key】，使用电子邮箱注册账号
       等级: 2
-      
+    - 标题: c.打开邮箱查看邮件，确认授权
+      等级: 2
+    - 标题: d.回到网页，使用设置好的密码登陆
+      等级: 2
+    - 标题: e.新建并复制密钥
+      等级: 2
+
+    - 标题: 4.使用API密钥批量抠图
+      等级: 1
+    - 标题: a.在remove-bg.py文件添加密钥，并【Ctrl+S】保存
+      等级: 2
+    - 标题: b.在终端窗口输入一条指令：python remove-bg.py，并回车
+      等级: 2
+    - 标题: c.查看抠图结果
+      等级: 2
   人物列表:
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
@@ -45,44 +61,79 @@ $schema: Dialog
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
       文件名: 代码包
-      链接: https://res.pandateacher.com/FJ1BM3691669114521532.zip
+      链接: https://res.pandateacher.com/P76P478U1669342813576.zip
+  - 云桌面上传:
+      云桌面id: dt-lMXiTwLf 
+      文件名: 代码包
+      链接: https://res.pandateacher.com/ET4PG8111669345154225.zip
   - 发言:
        谁: 吴枫
        说:
-        - 这是你将要使用的爬虫代码文件，它会自己加载好，并且为你自动解压，存放进云桌面。
+        - 这是你将要使用的代码文件，它会自己加载好，并且为你自动解压，存放进云桌面。
         - 让我们正式开始吧。请跟随下图的**实现步骤**逐一完成每个步骤。
         - 一定要记得看清楚步骤的细节提示！！这个非常重要！！
+        - 在这之前，当你看到要上传的代码文件夹后，点击上传文件夹，它会自动帮助你解压。
+        - 你一定要等待它解压完成后，再使用VS Code打开文件夹。
+        - 【这里加个图解释一下，防止报错】
+  - 大纲:
+      标题: 1.准备运行环境
+      等级: 1
   - 发言:
        谁: 吴枫
        说:
-        - 这是你将要使用的爬虫代码文件，它会自己加载好，并且为你自动解压，存放进云桌面。
-        - 让我们正式开始吧。请跟随下图的**实现步骤**逐一完成每个步骤。
-        - 一定要记得
-        - 在这之前，先将系统文件解压，并对系统文件进行安装，安装之后，就可以开始继续往下看。
-        
+        - 云桌面开机后，你会发现我已经为你安装好了必要的运行环境。
+        - 但是因为云桌面的特殊性(一人一机)，被更新后的云桌面，所有软件都会呈现初始状态。
+        - 为了能顺畅地开始你的实操，你需要进行一些必要的设置。
   - 大纲:
-      标题: 1.打开文件夹
+      标题: a.打开VS Code，点击扩展按钮
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/FXBQP8RM1669343806059.png
+  - 大纲:
+      标题: b.在搜索框输入Chinese，点击install
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/19P4U9FO1669343900860.png
+  - 大纲:
+      标题: c.重启VS Code
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/JGDKC7GR1669343952985.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 重启后的界面如下图。
+  - 图片:
+      地址: https://res.pandateacher.com/U3G81SDC1669344124932.png
+  - 大纲:
+      标题: 2.打开代码包
       等级: 1
   - 大纲:
-      标题: a.在桌面找到【代码运行文件】，单击右键，选择【通过Code打开】
+      标题: a.拖动文件夹至代码区
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/GN456QSB1667904252959.jpg
+      地址: https://res.pandateacher.com/SOQFUNJX1669344218646.jfif
   - 大纲:
-      标题: b.选择信任此作者
+      标题: b.“信任此作者”
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/9A2V9X4Y1667904800072.jpg
+      地址: https://res.pandateacher.com/19L7K3BJ1669344291080.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 打开后应该如图下所示：
+      谁: 吴枫
+      说:
+        - 然后会显示这些提示，一律选择关闭。
   - 图片:
-        地址: https://res.pandateacher.com/YHFUFSI41667896042149.png
+      地址: https://res.pandateacher.com/1VOFXVSH1669344356598.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 打开后是否如图所示？
+      谁: 吴枫
+      说:
+        - 代码包打开后，你会看到这个区域长这样。
+  - 图片:
+      地址: https://res.pandateacher.com/LPDN2Q7Q1669344374410.png
+  - 发言:
+        谁: 吴枫
+        说:
+          - 打开代码包后是否如图所示？
   - 单选:
         选项:
           - 是的，没问题
@@ -99,54 +150,132 @@ $schema: Dialog
       - 发言:
           谁: 吴枫
           说:
-           - 联系你的助教老师帮助你吧~
-  - 大纲:
-      标题: 2.爬取抖音视频
-      等级: 1
-  - 大纲:
-      标题: a.点击文件夹最下方的【task.txt】
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/YGCQWQYK1667904969811.jpg
-  - 大纲:
-      标题: b. 将下面的链接粘贴在下图所示的代码框内
-      等级: 2
-  - 发言:
-       谁: 吴枫
-       说:
-        - https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
-  - 图片:
-        地址: https://res.pandateacher.com/2EVW6Z8I1667896429080.png
-  - 发言:
-       谁: 吴枫
-       说:
-        - 粘贴好了吗？下面有个非常重要的步骤，就是**保存**！！
-        - 按住【ctrl+s】保存，能够防止代码留白，防止程序**找不到下载链接**
-  - 大纲:
+           - 你可以联系你的助教老师帮助你。
+  - 大纲:   
       标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/NUAXMVKC1667897124348.png
-  - 发言:
-       谁: 吴枫
-       说:
-        -  在终端窗口输入一条指令：pip install -r requirements.txt
-        -  这样就可以将代码所依赖的模块和库安装好。
-
-  - 大纲:
-      标题: d.在终端窗口输入一条指令：python main.py
+      地址: https://res.pandateacher.com/XFG5VQR81669344724459.png
+  - 大纲:    
+      标题: d.在终端窗口输入一条指令：pip install removebg，并回车
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/3QCRPBUH1667897265339.png
-  - 大纲:
-      标题: e.输入完指令之后，点击【enter】回车键，使代码开始运行。
-      等级: 2
+      地址: https://res.pandateacher.com/NRLX9EGQ1669344776694.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 运行成功的图如下：
+      谁: 吴枫
+      说:
+        - 运行成功后的结果如下图。
   - 图片:
-        地址: https://res.pandateacher.com/VH7O2JUL1667897521688.png
+      地址: https://res.pandateacher.com/NRLX9EGQ1669344776694.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 运行后是否如图所示？
+  - 单选:
+        选项:
+          - 是的，没问题
+          - 不是，长得不一样
+  - 匹配:
+    - 模式: 是的，没问题
+      内容: 
+      - 发言:
+          谁: 吴枫
+          说:
+           - 不错，好的开始是成功的一半。
+    - 模式: 不是，长得不一样
+      内容:
+      - 发言:
+          谁: 吴枫
+          说:
+           - 耐心检查步骤是否出现错误，相信一定能够解决。
+  - 大纲:
+      标题: 3.获取抠图网站API密钥
+      等级: 1
+  - 大纲:
+      标题: a.打开txt文件，复制里面的网页链接，粘贴到谷歌浏览器
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/CQM6QLL31669345285061.png
+  - 大纲:
+      标题: b.点击【Get API Key】，使用电子邮箱注册账号
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/R7YQOGSC1669345535707.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 进入网站，你会看到获取API密钥的入口，点击它。
+        - 然后你会看到登陆和注册账号的界面。
+  - 图片:
+      地址: https://res.pandateacher.com/CSH85OWM1669345535795.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 选择电子邮箱注册，并设置你的API账号密码。
+  - 图片:
+      地址: https://res.pandateacher.com/OULNNOZJ1669345535755.png
+  - 图片:
+      地址: https://res.pandateacher.com/8MHIAU6W1669345789714.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 然后你会看到这个界面，表示网站已经给你的邮箱发送了邮件。
+  - 大纲:
+      标题: c.打开邮箱查看邮件，确认授权
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/M7LOY5LL1669345981065.png
+  - 大纲:
+      标题: d.回到网页，使用注册时设置好的密码登陆
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/CG81XX2X1669345981121.png
+  - 图片:
+      地址: https://res.pandateacher.com/1WP5UAAE1669345980980.jfif
+  - 发言:
+      谁: 吴枫
+      说:
+        - 这样就是登陆成功了。
+  - 大纲:
+      标题: e.新建并复制密钥
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/17MX4BS11669346194329.jfif
+  - 发言:
+      谁: 吴枫
+      说:
+        - 这里是获取密钥的入口。
+  - 图片:
+      地址: https://res.pandateacher.com/63465AXM1669346194383.jfif
+  - 发言:
+      谁: 吴枫
+      说:
+        - 这里可以为你的密钥取个名字。
+  - 图片:
+      地址: https://res.pandateacher.com/QP93IHST1669346194445.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 保存并复制它，你就成功获取到一个有效的API密钥了。
+        - 我们马上开始用它批量抠图吧。
+  - 大纲:
+      标题: 4.使用API密钥批量抠图
+      等级: 1
+  - 大纲:
+      标题: a.在remove-bg.py文件替换密钥，并【Ctrl+S】保存
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/N72WSPRD1669346575934.png
+  - 大纲:
+      标题: b.在终端窗口输入一条指令：python remove-bg.py，并回车
+      等级: 2
+  - 图片:
+      地址: https://res.pandateacher.com/2SZCEBAK1669346655353.png
+  - 大纲:      
+      标题: c.查看抠图结果
+      等级: 2       
+  - 图片:
+      地址: https://res.pandateacher.com/64GW2WAI1669346516000.png
   - 发言:
        谁: 吴枫
        说:
@@ -162,39 +291,10 @@ $schema: Dialog
       - 发言:
           谁: 吴枫
           说:
-           - 太棒了，恭喜你成功爬取视频啦~
+           - 太棒了，恭喜你成功实现AI批量抠图啦。
     - 模式: 不是，没有出现图中的内容
       内容:
       - 发言:
           谁: 吴枫
           说:
-           - 检查一下task是否保存，保存后再重新来一遍**新建终端**的操作试试看？相信你一定没问题。
-  - 发言:
-       谁: 吴枫
-       说:
-        - 这里我还为你准备了几个链接，都是非常有趣的视频，可以多尝试几次。
-        - 链接1：https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
-        - 链接2：https://www.douyin.com/user/MS4wLjABAAAAZ4tsdtwes8aLJLES5I-Vg5tH3V8Z_G-PabQBFNOROrA
-        - 链接3：https://www.douyin.com/user/MS4wLjABAAAAi6Nb_EEl9mNO4xaCsoPE5TtM3YAjnpLB45EU5zALC68
-  - 大纲:
-      标题: 3.查看本地下载的视频文件
-      等级: 1
-  - 大纲:
-      标题: a.在vscode内部查看
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/L5BV3ZK11667898200571.png
-  - 发言:
-       谁: 吴枫
-       说:
-        - 下载的视频文件会出现在文件夹里，点击即可查看。
-  - 大纲:
-      标题: b.在电脑文件夹里查看
-      等级: 2
-  - 图片:
-        地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
-  - 发言:
-       谁: 吴枫
-       说:
-        - 看到红框里的文件夹路径了吗？下载的视频文件就保存在这里~
-        - 是不是感觉很神奇呢？，如果想要继续了解这个代码的其他使用技巧，就继续往下学习吧。
+           - 检查一下是否出现了什么问题。
