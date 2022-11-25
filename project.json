@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "一键批量抠图案例分享",
+  "description": "利用 Python 脚本调用 removebg api 实现一键批量抠图",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "一键批量抠图案例分享",
-  "description": "利用 Python 脚本调用 removebg api 实现一键批量抠图"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/nbMHz6u5tBpNLI4I7N41J.webp.png"
 }
